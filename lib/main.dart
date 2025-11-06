@@ -32,10 +32,10 @@ class MainApp extends StatelessWidget {
             
 
             Stack(
-              alignment: Alignment.topRight,
+              alignment: Alignment.centerLeft,
               children: [
                 Container(width: 200, height: 200, color: Colors.blue[100]),
-                Icon(Icons.star, size: 100, color: Colors.amber),
+                Icon(Icons.star, size: 100, color: Colors.red),
                 Text(
                   "Superpose !",
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
@@ -59,10 +59,11 @@ class MainApp extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
-                Text('Titre principal', style: TextStyle(fontSize: 25)),
+                Text('Titre principal: Ceci est atelier 2 flutter', style: TextStyle(fontSize: 25)),
                 SizedBox(height: 20),
-                Text('Sous-titre ou description'),
+                Text('Sous-titre ou description', style: TextStyle(fontSize: 20)),
                 Icon(Icons.thumb_up, color: Colors.green, size:40),
+                Text('Bien joue'),
               ],
             ),
 
